@@ -15,7 +15,7 @@ body{
     display: grid;
     place-items: center;
     background-color: hsl(212, 45%, 89%);
-    margin: 25rem auto;
+    margin: 20rem auto;
 }
 .code{
     background-color: hsl(0, 0%, 100%);
